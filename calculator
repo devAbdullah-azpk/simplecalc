@@ -1,0 +1,23 @@
+print("1 - Add")
+print("2 - Subtract")
+print("3 - Multiply")
+print("4 - Divide")
+user = int(input("What operation would you like to select? "))
+
+if (user in [1,2,3,4]):
+    num1= int(input("Enter first number: "))
+    num2 = int(input("Enter second number: "))
+
+    if (user == 1):
+        result = num1 + num2
+    elif (user == 2):
+        result = num1 - num2
+    elif (user == 3):
+        result = num1 * num2
+    elif (user == 4):
+        result = num1 // num2
+
+else:
+    print("No valid entry was made...")
+
+print("Your answer is: {}".format(result))
